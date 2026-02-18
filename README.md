@@ -1,0 +1,2 @@
+# firooz-gpt
+Mahan
